@@ -64,6 +64,19 @@ h1, h2, h3 {
 }
 .skip:focus { top: 12px; }
 
+.announce {
+  margin: 0;
+  padding: 12px 16px;
+  background: #1F2F5C;
+  color: #F2B632;
+  font-family: "Alfa Slab One", "Roboto Slab", serif;
+  font-weight: 400;
+  font-size: clamp(1.05rem, 3.4vw, 1.4rem);
+  line-height: 1.25;
+  text-align: center;
+  letter-spacing: 0.02em;
+}
+
 :focus-visible {
   outline: 3px solid var(--navy);
   outline-offset: 3px;
@@ -483,6 +496,7 @@ h1, h2, h3 {
 }
 
 @media (max-width: 560px) {
+  .announce { padding: 10px 12px; font-size: 1.05rem; }
   .hero { min-height: 0; padding: 28px 0; }
   .hero-card { padding: 28px 22px; }
   .hero h1 { font-size: clamp(40px, 12vw, 54px); }
