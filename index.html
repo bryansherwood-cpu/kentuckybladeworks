@@ -31,7 +31,24 @@
   <link rel="preload" href="/fonts/source-sans-3.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/fonts/playfair-display-italic.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" as="image" href="/assets/hero-1600.avif" type="image/avif" fetchpriority="high">
-  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/styles.css?v=kb3">
+  <style>
+    .announce {
+      margin: 0;
+      padding: 12px 16px;
+      background: #1F2F5C;
+      color: #F2B632;
+      font-family: "Alfa Slab One", "Roboto Slab", serif;
+      font-weight: 400;
+      font-size: clamp(1.05rem, 3.4vw, 1.4rem);
+      line-height: 1.25;
+      text-align: center;
+      letter-spacing: 0.02em;
+    }
+    @media (max-width: 560px) {
+      .announce { padding: 10px 12px; font-size: 1.05rem; }
+    }
+  </style>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -347,6 +364,6 @@
       <p class="copy">© 2027 Kentucky Bladeworks</p>
     </div>
   </footer>
-  <script src="/site.js" defer></script>
+  <script src="/site.js?v=kb3" defer></script>
 </body>
 </html>
