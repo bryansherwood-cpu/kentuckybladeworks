@@ -209,9 +209,21 @@ h1, h2, h3 {
 }
 .lead { font-size: 20px; margin: 0 0 14px; color: var(--ink); }
 .hours {
-  margin: 0 0 24px;
+  margin: 0 0 12px;
   font-weight: 700;
   color: var(--navy);
+}
+.free-pill {
+  display: inline-block;
+  max-width: 100%;
+  margin: 0 0 24px;
+  padding: 7px 14px;
+  background: var(--gold);
+  color: var(--navy);
+  font-weight: 700;
+  font-size: 0.95rem;
+  line-height: 1.3;
+  border-radius: 999px;
 }
 .hours-light { color: #fff; margin-bottom: 28px; }
 .btn-row { display: flex; gap: 12px; flex-wrap: wrap; }
@@ -266,6 +278,21 @@ h1, h2, h3 {
   padding: 32px;
 }
 
+.free-banner {
+  margin: 0 0 20px;
+  padding: 22px 24px;
+  background: #F2B632;
+  color: #1F2F5C;
+  font-family: "Alfa Slab One", "Roboto Slab", serif;
+  font-weight: 700;
+  font-size: 1.35rem;
+  line-height: 1.3;
+  text-align: center;
+  border-radius: 18px;
+}
+.free-banner strong {
+  font-weight: 700;
+}
 .prices {
   width: 100%;
   border-collapse: collapse;
@@ -459,6 +486,8 @@ h1, h2, h3 {
   .hero { min-height: 0; padding: 28px 0; }
   .hero-card { padding: 28px 22px; }
   .hero h1 { font-size: clamp(40px, 12vw, 54px); }
+  .free-banner { font-size: 1.25rem; padding: 18px 16px; }
+  .free-pill { font-size: 0.9rem; }
   .prices th, .prices td { padding: 16px; font-size: 17px; }
   .prices small { display: block; margin: 0; }
   .foot { grid-template-columns: 1fr; text-align: center; justify-items: center; }
