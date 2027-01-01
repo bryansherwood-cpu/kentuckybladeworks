@@ -101,9 +101,10 @@
           </svg>
         </a>
       </div>
-      <p class="copy">© 2027 Kentucky Bladeworks</p>
+      <p class="copy">© <span class="js-year">2027</span> Kentucky Bladeworks</p>
     </div>
   </footer>
+  <script>document.querySelectorAll(".js-year").forEach(function(el){el.textContent=new Date().getFullYear()})</script>
   <script src="/site.js?v=kb3" defer></script>
 </body>
 </html>
